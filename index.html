@@ -1,8 +1,12 @@
 <!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>禾家网络 · 安卓下载</title>
 <style>
-body{margin:0;background:radial-gradient(circle at 85% 5%,#ffe7b8,transparent 35%),#eff5ef;color:#163d35;font:16px/1.75 system-ui;display:grid;place-items:center;min-height:100svh}main{margin:20px;padding:clamp(22px,5vw,48px);background:#ffffffed;border-radius:28px;box-shadow:0 18px 60px #15473512;max-width:420px}header{display:flex;align-items:center;gap:16px}h1{margin:0;font-size:30px}small{color:#48675f}a{display:block;text-align:center;background:#116452;color:white;text-decoration:none;padding:14px;border-radius:15px;font-weight:bold;font-size:18px;margin:26px 0}footer{border-top:1px solid #dae5df;padding-top:16px;display:flex;align-items:center;gap:16px}img{width:116px}p{margin:20px 0}</style>
+body{margin:0;background:radial-gradient(circle at 85% 5%,#ffe7b8,transparent 35%),#eff5ef;color:#163d35;font:16px/1.75 system-ui;display:grid;place-items:center;min-height:100svh}main{margin:20px;padding:clamp(22px,5vw,48px);background:#ffffffed;border-radius:28px;box-shadow:0 18px 60px #15473512;max-width:420px}header{display:flex;align-items:center;gap:16px}h1{margin:0;font-size:30px}small{color:#48675f}a,button{display:block;text-align:center;background:#116452;color:white;text-decoration:none;padding:14px;border-radius:15px;font-weight:bold;font-size:18px;margin:26px 0}footer{border-top:1px solid #dae5df;padding-top:16px;display:flex;align-items:center;gap:16px}img{width:116px}p{margin:20px 0}button,input{box-sizing:border-box;width:100%;border:none;cursor:pointer}button{margin:14px 0}button:disabled{opacity:.65}input{margin:6px 0;padding:14px;background:#f6f9f7;font-size:16px;border:1px solid #9cb7ad;border-radius:12px;cursor:text}form{margin-top:24px}[hidden]{display:none}#status{font-size:14px;color:#785012}main{min-width:0}img{max-width:45%}</style>
 <main><header><svg width="66" height="66" viewBox="0 0 64 64"><rect width="64" height="64" rx="18" fill="#116452"/><path d="M12 31L32 14 52 31M19 29V49H45V29" stroke="white" stroke-width="4" fill="none" stroke-linejoin="round"/><path fill="#ffd78a" d="M32 46Q16 32 32 29Q48 32 32 46"/></svg><div><h1>禾家网络</h1><small>v1.6　·　Android 11 及以上</small></div></header>
-<a href="https://github.com/yihao-123/hejia-download/releases/latest/download/Hejia.apk">↓　下载安卓安装包（5.8 MB）</a>
+<form><label>下载密码<input type="password" required autocomplete="current-password" placeholder="请输入家人提供的下载密码"></label>
+<button type="submit">验证密码</button></form>
+<div role="status" id="status"></div>
+<a id="apk" hidden download="Hejia.apk">↓　下载安卓安装包（5.8 MB）</a>
+<script src="./unlock.js"></script>
 <p>下载后，打开 <b>Hejia.apk</b> 安装。首次连接时，请扫描或输入家人提供的专属邀请码。每台手机使用一个邀请码。</p>
 <p><small>在微信里无法下载？点击右上角的菜单，选择「在浏览器打开」。</small></p>
 <footer><img src="Hejia-QR.png" alt="下载页二维码"><small>用安卓手机扫码<br>在手机上打开下载页</small></footer></main></html>
